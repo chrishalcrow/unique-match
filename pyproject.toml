@@ -1,0 +1,21 @@
+[project]
+name = "unique-match"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "chrishalcrow", email = "chrishalcrow@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.3.2",
+    "pandas>=2.3.1",
+    "spikeinterface>=0.103.0",
+]
+
+[project.scripts]
+unique-match = "unique_match:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
